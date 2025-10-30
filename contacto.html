@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Thrones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a class="hipervinculos" href="index.html">Inicio</a></li>
+                <li><a class="hipervinculos" href="personajes.html">Personajes</a></li>
+                <li><a class="hipervinculos" href="episodios.html">Capitulos</a></li>
+                <li><a class="hipervinculos" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contacto">
+        <section class="form-card">
+            <h2>Dejanos tu comentario</h2>
+            <form class="form-grid" autocomplete="on">
+            <div class="campo">
+                <label for="c-nombre">Nombre</label>
+                <input type="text" id="c-nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="c-email">Correo electrónico</label>
+                <input type="email" id="c-email" name="email" placeholder="tuemail@ejemplo.com" required>
+            </div>
+
+            <div class="campo campo-lleno">
+                <label for="c-comentario">Comentario</label>
+                <textarea id="c-comentario" name="comentario" rows="5" placeholder="Escribí tu comentario..." required></textarea>
+            </div>
+
+            <div class="acciones campo-lleno">
+                <button type="submit" class="boton-primario">Enviar comentario</button>
+            </div>
+            </form>
+        </section>
+
+        <section class="form-card">
+            <h2>Suscribite a nuestras novedades</h2>
+            <form class="form-grid" autocomplete="on">
+            <div class="campo campo-lleno">
+                <label for="s-email">Correo electrónico</label>
+                <input type="email" id="s-email" name="suscripcion-email" placeholder="tuemail@ejemplo.com" required>
+            </div>
+
+            <div class="acciones campo-lleno">
+                <button type="submit" class="boton-secundario">Suscribirme</button>
+            </div>
+            </form>
+        </section>
+</main>
+
+    <footer>
+        <p>Alumno: Tobias Guasch
+            - Año: 2025
+        </p>
+    </footer>
+</body>
+</html>
